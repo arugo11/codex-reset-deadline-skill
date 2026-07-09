@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Reset Deadline"
+  short_description: "Check Codex banked reset expiry safely"
+  default_prompt: "Use $codex-reset-deadline to check my Codex reset deadlines."
